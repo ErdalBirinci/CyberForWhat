@@ -26,6 +26,9 @@ const PAGES: Record<Locale, Record<string, string>> = {
     "pages.code_note4": "production build",
     "pages.stack_s4": "Reports in 5 formats (JSON, CSV, PDF, DOCX, XLSX) and 7 languages",
     "pages.stack_tests": "Tests",
+    "cap.4.title": "Network Exposure Assessment",
+    "cap.7.title": "Vulnerability Disclosure Assessment",
+    "cap.10.title": "Remediation Management",
   },
   fi: {
     "pages.eyebrow": "Julkinen projekti — staattinen yleiskatsaus",
@@ -64,6 +67,8 @@ const PAGES: Record<Locale, Record<string, string>> = {
     "pages.code_note4": "produktionsbygge",
     "pages.stack_s4": "Rapporter i 5 format (JSON, CSV, PDF, DOCX, XLSX) och 7 språk",
     "pages.stack_tests": "Tester",
+    "cap.4.title": "Bedömning av nätverks\u00ADexponering",
+    "cap.7.title": "Bedömning av sårbarhets\u00ADrapportering",
   },
   de: {
     "pages.eyebrow": "Öffentliches Projekt — statische Übersicht",
@@ -83,6 +88,8 @@ const PAGES: Record<Locale, Record<string, string>> = {
     "pages.code_note4": "Produktions-Build",
     "pages.stack_s4": "Berichte in 5 Formaten (JSON, CSV, PDF, DOCX, XLSX) und 7 Sprachen",
     "pages.stack_tests": "Tests",
+    "cap.4.title": "Bewertung der Netzwerk\u00ADexposition",
+    "cap.10.title": "Behebungs\u00ADmanagement",
   },
   fr: {
     "pages.eyebrow": "Projet public — aperçu statique",
