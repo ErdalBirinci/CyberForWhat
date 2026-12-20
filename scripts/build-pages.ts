@@ -19,6 +19,13 @@ const PAGES: Record<Locale, Record<string, string>> = {
     "pages.top": "Back to top",
     "pages.nav_safety": "Safety",
     "pages.nav_quickstart": "Quick start",
+    "pages.aria_main": "Main",
+    "pages.aria_lang": "Language",
+    "pages.code_note1": "plans, default settings, fictional demo organization",
+    "pages.code_note3": "automated tests",
+    "pages.code_note4": "production build",
+    "pages.stack_s4": "Reports in 5 formats (JSON, CSV, PDF, DOCX, XLSX) and 7 languages",
+    "pages.stack_tests": "Tests",
   },
   fi: {
     "pages.eyebrow": "Julkinen projekti — staattinen yleiskatsaus",
@@ -31,6 +38,13 @@ const PAGES: Record<Locale, Record<string, string>> = {
     "pages.top": "Takaisin alkuun",
     "pages.nav_safety": "Turvallisuus",
     "pages.nav_quickstart": "Pika-aloitus",
+    "pages.aria_main": "Päävalikko",
+    "pages.aria_lang": "Kieli",
+    "pages.code_note1": "suunnitelmat, oletusasetukset, kuvitteellinen demo-organisaatio",
+    "pages.code_note3": "automaattiset testit",
+    "pages.code_note4": "tuotantoversio",
+    "pages.stack_s4": "Raportit viidessä muodossa (JSON, CSV, PDF, DOCX, XLSX) ja seitsemällä kielellä",
+    "pages.stack_tests": "Testit",
   },
   sv: {
     "pages.eyebrow": "Offentligt projekt — statisk översikt",
@@ -43,6 +57,13 @@ const PAGES: Record<Locale, Record<string, string>> = {
     "pages.top": "Tillbaka till toppen",
     "pages.nav_safety": "Säkerhet",
     "pages.nav_quickstart": "Snabbstart",
+    "pages.aria_main": "Huvudmeny",
+    "pages.aria_lang": "Språk",
+    "pages.code_note1": "planer, standardinställningar, fiktiv demo-organisation",
+    "pages.code_note3": "automatiska tester",
+    "pages.code_note4": "produktionsbygge",
+    "pages.stack_s4": "Rapporter i 5 format (JSON, CSV, PDF, DOCX, XLSX) och 7 språk",
+    "pages.stack_tests": "Tester",
   },
   de: {
     "pages.eyebrow": "Öffentliches Projekt — statische Übersicht",
@@ -55,6 +76,13 @@ const PAGES: Record<Locale, Record<string, string>> = {
     "pages.top": "Nach oben",
     "pages.nav_safety": "Sicherheit",
     "pages.nav_quickstart": "Schnellstart",
+    "pages.aria_main": "Hauptnavigation",
+    "pages.aria_lang": "Sprache",
+    "pages.code_note1": "Tarife, Standardeinstellungen, fiktive Demo-Organisation",
+    "pages.code_note3": "automatisierte Tests",
+    "pages.code_note4": "Produktions-Build",
+    "pages.stack_s4": "Berichte in 5 Formaten (JSON, CSV, PDF, DOCX, XLSX) und 7 Sprachen",
+    "pages.stack_tests": "Tests",
   },
   fr: {
     "pages.eyebrow": "Projet public — aperçu statique",
@@ -67,6 +95,13 @@ const PAGES: Record<Locale, Record<string, string>> = {
     "pages.top": "Retour en haut",
     "pages.nav_safety": "Sécurité",
     "pages.nav_quickstart": "Démarrage rapide",
+    "pages.aria_main": "Navigation principale",
+    "pages.aria_lang": "Langue",
+    "pages.code_note1": "offres, paramètres par défaut, organisation de démonstration fictive",
+    "pages.code_note3": "tests automatisés",
+    "pages.code_note4": "build de production",
+    "pages.stack_s4": "Rapports en 5 formats (JSON, CSV, PDF, DOCX, XLSX) et 7 langues",
+    "pages.stack_tests": "Tests",
   },
   es: {
     "pages.eyebrow": "Proyecto público — resumen estático",
@@ -79,6 +114,13 @@ const PAGES: Record<Locale, Record<string, string>> = {
     "pages.top": "Volver arriba",
     "pages.nav_safety": "Seguridad",
     "pages.nav_quickstart": "Inicio rápido",
+    "pages.aria_main": "Navegación principal",
+    "pages.aria_lang": "Idioma",
+    "pages.code_note1": "planes, configuración predeterminada, organización de demostración ficticia",
+    "pages.code_note3": "pruebas automatizadas",
+    "pages.code_note4": "compilación de producción",
+    "pages.stack_s4": "Informes en 5 formatos (JSON, CSV, PDF, DOCX, XLSX) y 7 idiomas",
+    "pages.stack_tests": "Pruebas",
   },
   tr: {
     "pages.eyebrow": "Herkese açık proje — statik genel bakış",
@@ -91,6 +133,13 @@ const PAGES: Record<Locale, Record<string, string>> = {
     "pages.top": "Başa dön",
     "pages.nav_safety": "Güvenlik",
     "pages.nav_quickstart": "Hızlı başlangıç",
+    "pages.aria_main": "Ana menü",
+    "pages.aria_lang": "Dil",
+    "pages.code_note1": "planlar, varsayılan ayarlar, kurgusal demo kuruluş",
+    "pages.code_note3": "otomatik testler",
+    "pages.code_note4": "üretim derlemesi",
+    "pages.stack_s4": "5 formatta (JSON, CSV, PDF, DOCX, XLSX) ve 7 dilde raporlar",
+    "pages.stack_tests": "Testler",
   },
 };
 
@@ -223,12 +272,12 @@ section.block{padding:64px 0 0}
 .cap .top{display:flex;align-items:center;justify-content:space-between}
 .num-badge{display:flex;width:40px;height:40px;align-items:center;justify-content:center;border-radius:12px;background:linear-gradient(145deg,rgba(34,211,238,.18),rgba(139,92,246,.14));border:1px solid rgba(34,211,238,.28);color:var(--cyan2);font-family:var(--mono);font-size:.78rem;font-weight:700;letter-spacing:.06em}
 .step-num{font-family:var(--mono);font-size:.72rem;color:var(--cyan2);letter-spacing:.1em}
-.cap h3{margin-top:14px}
+.cap h3{margin-top:14px;overflow-wrap:break-word;hyphens:auto}
 .cap p{margin-top:8px;font-size:.8rem;line-height:1.6;color:var(--muted)}
 .grid-how{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
 .how{padding:22px;display:flex;flex-direction:column;gap:0}
 .how .top{display:flex;align-items:center;gap:10px}
-.how h3{margin-top:14px}
+.how h3{margin-top:14px;overflow-wrap:break-word;hyphens:auto}
 .how p{margin-top:8px;font-size:.85rem;line-height:1.6;color:var(--muted)}
 .table-wrap{overflow-x:auto;border-radius:14px}
 table{width:100%;border-collapse:separate;border-spacing:0;font-size:.84rem}
@@ -331,7 +380,7 @@ const html = `<!doctype html>
       <span class="brand-mark">${ICON_SHIELD}</span>
       <span>CyberFor<b>What</b></span>
     </a>
-    <nav class="nav-links" aria-label="Main">
+    <nav class="nav-links" aria-label="Main" data-i18n-aria="pages.aria_main">
       <a href="#platform" data-i18n="nav.platform">${esc(t("nav.platform"))}</a>
       <a href="#capabilities" data-i18n="nav.capabilities">${esc(t("nav.capabilities"))}</a>
       <a href="#how-it-works" data-i18n="nav.how_it_works">${esc(t("nav.how_it_works"))}</a>
@@ -339,7 +388,7 @@ const html = `<!doctype html>
       <a href="#quickstart" data-i18n="pages.nav_quickstart">${esc(t("pages.nav_quickstart"))}</a>
     </nav>
     <div class="nav-actions">
-      <select id="langSel" class="lang" aria-label="Language">
+      <select id="langSel" class="lang" aria-label="Language" data-i18n-aria="pages.aria_lang">
         ${LOCALES.map((l) => `<option value="${l}">${esc(LOCALE_NAMES[l])}</option>`).join("")}
       </select>
       <a class="btn btn-sm" href="${REPO_URL}" rel="noopener">${ICON_GITHUB}<span class="gh-text">GitHub</span></a>
@@ -518,13 +567,13 @@ const html = `<!doctype html>
           <div class="code">
             <div><span class="p">$ </span>bun install</div>
             <div><span class="p">$ </span>bun run scripts/seed.ts</div>
-            <div class="c"># plans, default settings, fictional demo organization</div>
+            <div class="c"># <span data-i18n="pages.code_note1">${esc(t("pages.code_note1"))}</span></div>
             <div><span class="p">$ </span>bun run dev</div>
             <div class="c"># http://127.0.0.1:3000</div>
             <div><span class="p">$ </span>bun run tests/run.ts</div>
-            <div class="c"># automated tests</div>
+            <div class="c"># <span data-i18n="pages.code_note3">${esc(t("pages.code_note3"))}</span></div>
             <div><span class="p">$ </span>bun run build</div>
-            <div class="c"># production build</div>
+            <div class="c"># <span data-i18n="pages.code_note4">${esc(t("pages.code_note4"))}</span></div>
           </div>
           <p style="margin-top:14px;font-size:.78rem;color:var(--dim)">README.md ${ICON_ARROW} <a href="${REPO_URL}#readme" style="color:var(--cyan2)" rel="noopener" data-i18n="res.documentation">${esc(t("res.documentation"))}</a></p>
         </div>
@@ -534,8 +583,8 @@ const html = `<!doctype html>
             <li>${ICON_CHECK}<span>Next.js 15 (App Router) · React 19 · TypeScript · Tailwind CSS v4</span></li>
             <li>${ICON_CHECK}<span>Three.js / React Three Fiber · d3-force · Recharts</span></li>
             <li>${ICON_CHECK}<span>SQLite via node:sqlite · scrypt auth · TOTP MFA · RBAC</span></li>
-            <li>${ICON_CHECK}<span>Reports in 5 formats (JSON, CSV, PDF, DOCX, XLSX) and 7 languages<small>English · Suomi · Svenska · Deutsch · Français · Español · Türkçe</small></span></li>
-            <li>${ICON_CHECK}<span>Tests<small>bun run tests/run.ts</small></span></li>
+            <li>${ICON_CHECK}<span><span data-i18n="pages.stack_s4">${esc(t("pages.stack_s4"))}</span><small>English · Suomi · Svenska · Deutsch · Français · Español · Türkçe</small></span></li>
+            <li>${ICON_CHECK}<span><span data-i18n="pages.stack_tests">${esc(t("pages.stack_tests"))}</span><small>bun run tests/run.ts</small></span></li>
           </ul>
         </div>
       </div>
@@ -586,6 +635,12 @@ const DICTS = ${JSON.stringify(dicts).replace(/</g, "\\u003c")};
       var k = nodes[i].getAttribute("data-i18n");
       var v = d[k] !== undefined ? d[k] : DICTS.en[k];
       if (v !== undefined) nodes[i].textContent = v;
+    }
+    var ariaNodes = document.querySelectorAll("[data-i18n-aria]");
+    for (var j = 0; j < ariaNodes.length; j++) {
+      var ak = ariaNodes[j].getAttribute("data-i18n-aria");
+      var av = d[ak] !== undefined ? d[ak] : DICTS.en[ak];
+      if (av !== undefined) ariaNodes[j].setAttribute("aria-label", av);
     }
     if (sel) sel.value = l;
     try { localStorage.setItem("cfw_locale", l); } catch (e) {}
